@@ -254,6 +254,23 @@ android_app_import {
 		enabled: false,
 	},
 	privileged: true,
-	system_ext_specific: true,
 }
 
+
+java_import {
+    name: "qti-telephony-common",
+    jars: ["proprietary/product/framework/qti-telephony-common.jar"],
+    installable: true,
+}
+
+java_import {
+    name: "qcrilhook",
+    jars: ["proprietary/product/framework/qcrilhook.jar"],
+    installable: true,
+}
+
+java_import {
+    name: "embmslibrary",
+    jars: ["proprietary/product/framework/embmslibrary.jar"],
+    installable: true,
+}
